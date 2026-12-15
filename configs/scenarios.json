@@ -1,0 +1,14 @@
+{
+  "note": "All parameters are illustrative assumptions, not estimated Iranian deposit-run rates or regulatory haircuts. cumulative_runoff is spread once across the chosen simulation horizon.",
+  "marketable_share_of_noncash_assets": 0.04,
+  "receivable_share_of_noncash_assets": 0.02,
+  "horizons_days": [7, 30, 90],
+  "scenarios": [
+    {"name": "baseline", "cumulative_runoff": 0.05, "collection_fraction": 0.30, "funding_fraction": 0.02, "extra_haircut": 0.00, "price_impact": 0.05},
+    {"name": "moderate", "cumulative_runoff": 0.10, "collection_fraction": 0.15, "funding_fraction": 0.01, "extra_haircut": 0.05, "price_impact": 0.10},
+    {"name": "severe", "cumulative_runoff": 0.20, "collection_fraction": 0.05, "funding_fraction": 0.00, "extra_haircut": 0.15, "price_impact": 0.20},
+    {"name": "combined", "cumulative_runoff": 0.25, "collection_fraction": 0.02, "funding_fraction": 0.00, "extra_haircut": 0.25, "price_impact": 0.30}
+  ],
+  "monte_carlo": {"draws": 200, "seed": 1405, "runoff_multiplier": [0.8, 1.2], "haircut_delta": [0.0, 0.05]},
+  "optimization": {"max_reallocation_fraction_assets": 0.02, "cash_yield": 0.0, "loan_yield": 0.12, "minimum_yield": 0.05}
+}

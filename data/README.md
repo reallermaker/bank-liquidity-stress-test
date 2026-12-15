@@ -1,0 +1,7 @@
+# Data contract / قرارداد داده
+
+`iran_bank_statements.csv` contains manually verified amounts from the linked audited CODAL interim balance sheets ending 1405/06/31. Dates are ISO Gregorian, monetary units **million IRR**, and `published_at` is the disclosure date. Bank symbols are identifiers for this cross-section, not permanent legal entity IDs. The file is a small transcription, not an API mirror.
+
+Fields: `assets` total assets, `equity` owners' equity, `deposits` customer deposits, `cash` cash and cash equivalents, `loans_and_claims` selected receivables (only used in the original descriptive CSV, not as eligible HQLA). Inspect each source link and accounting classification before appending another period. The importer requires a source URL and publication date; optional Excel input (`pip install -e '.[excel]'`) uses the same columns.
+
+The daily model **does not observe** marketable securities, unencumbered collateral, committed funding, deposit insurance status, contractually scheduled inflows, or 30-day HQLA eligibility. It creates transparent hypothetical sleeves of 4% saleable and 2% collectible from noncash assets. No direct CODAL figure supports these shares. The remainder is unclassified. The initial accounting identity uses `other_liabilities = assets - deposits - equity`; this residual is an accounting plug and cannot be treated as a maturity profile or wholesale funding.
