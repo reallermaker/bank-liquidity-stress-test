@@ -1,0 +1,4 @@
+bank_id,bank_name,report_date,published_at,source_url,assets,equity,deposits,cash,loans_and_claims
+وبملت,بانک ملت,2026-09-22,2026-12-06,https://www.codal.ir/Reports/InterimStatement.aspx?LetterSerial=ObLRHyPDORS0Uw5lAbRLSw%3d%3d,58906014945,6482050730,27423861723,3410822103,45209234799
+وتجارت,بانک تجارت,2026-09-22,2026-12-06,https://www.codal.ir/Reports/InterimStatement.aspx?LetterSerial=1ohWGp7vUQQQaQQQIDE6esUC9tuw%3d%3d,25471593075,2132259421,18277673233,1796332777,12797699537
+وبصادر,بانک صادرات ایران,2026-09-22,2026-12-06,https://www.codal.ir/Reports/InterimStatement.aspx?LetterSerial=WZty0ioMLOOObOOOiOOObOOO5XmB9t8Cxw%3d%3d,30609075900,227410349,17564452806,2755508365,15955291039

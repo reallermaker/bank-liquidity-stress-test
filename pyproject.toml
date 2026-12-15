@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iran-bank-liquidity-stress-test"
+version = "0.1.0"
+authors = [{name = "Mohsen Jalili"}]
+description = "Transparent illustrative cash-only deposit run-off scenarios for Iranian banks"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2,<4", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
